@@ -1,0 +1,1 @@
+On request of a friend, I wrote this tic-tac-toe game in Python. It is a console application that allows 0 to 2 players to play, (the rest is played by the computer)
